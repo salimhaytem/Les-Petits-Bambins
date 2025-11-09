@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Crèche Les Petits Bambins - Un environnement sûr et stimulant pour le développement de votre enfant">
+    <title>Crèche Les Petits Bambins - Accueil</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header avec Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <i class="fas fa-baby"></i>
+                        <span>Les Petits Bambins</span>
+                    </div>
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                        <li><a href="#a-propos" class="nav-link">À Propos</a></li>
+                        <li><a href="#services" class="nav-link">Nos Services</a></li>
+                        <li><a href="#equipe" class="nav-link">Notre Équipe</a></li>
+                        <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Section Hero / Accueil -->
+    <section id="accueil" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenue à la Crèche Les Petits Bambins</h1>
+            <p class="hero-subtitle">Un environnement chaleureux et sécurisé pour l'épanouissement de votre enfant</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Nous Contacter</a>
+                <a href="#a-propos" class="btn btn-secondary">En Savoir Plus</a>
+            </div>
+        </div>
+        <div class="hero-features">
+            <div class="feature-card">
+                <i class="fas fa-heart"></i>
+                <h3>Cadre Bienveillant</h3>
+                <p>Une équipe attentive et qualifiée</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>Activités Éducatives</h3>
+                <p>Éveil et développement</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Sécurité Totale</h3>
+                <p>Locaux aux normes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À Propos -->
+    <section id="a-propos" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Qui Sommes-Nous</span>
+                <h2 class="section-title">À Propos de Notre Crèche</h2>
+                <p class="section-description">
+                    Un lieu d'accueil privilégié pour vos enfants de 3 mois à 3 ans
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-child"></i>
+                        <p>Photo de la crèche</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">15</span>
+                            <span class="stat-label">Ans d'expérience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Enfants accueillis</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Notre Mission</h3>
+                    <p>
+                        La crèche Les Petits Bambins offre un environnement sûr, chaleureux et stimulant 
+                        où chaque enfant peut s'épanouir à son propre rythme. Notre équipe qualifiée 
+                        accompagne votre enfant dans ses découvertes quotidiennes.
+                    </p>
+                    <h3>Nos Valeurs</h3>
+                    <ul class="values-list">
+                        <li><i class="fas fa-check"></i> Respect du rythme de chaque enfant</li>
+                        <li><i class="fas fa-check"></i> Bienveillance et écoute active</li>
+                        <li><i class="fas fa-check"></i> Éveil et développement harmonieux</li>
+                        <li><i class="fas fa-check"></i> Communication transparente avec les parents</li>
+                        <li><i class="fas fa-check"></i> Alimentation saine et équilibrée</li>
+                    </ul>
+                    <div class="about-certifications">
+                        <div class="cert-badge">
+                            <i class="fas fa-certificate"></i>
+                            <span>Agrément CAF</span>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-award"></i>
+                            <span>Normes PMI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Ce Que Nous Offrons</span>
+                <h2 class="section-title">Nos Services</h2>
+                <p class="section-description">
+                    Des activités variées pour le développement de votre enfant
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Activités Créatives</h3>
+                    <p>Peinture, dessin, musique et activités manuelles pour développer la créativité et la motricité fine de votre enfant.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>Activités Motrices</h3>
+                    <p>Jeux de motricité globale, parcours adaptés et activités physiques pour développer l'équilibre et la coordination.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Éveil Linguistique</h3>
+                    <p>Histoires, comptines et jeux de langage pour enrichir le vocabulaire et favoriser l'expression orale.</p>
+                    </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Repas Équilibrés</h3>
+                    <p>Menus variés et équilibrés préparés sur place avec des produits frais. Adaptés aux allergies et régimes spécifiques.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3>Temps de Repos</h3>
+                    <p>Espaces calmes et confortables pour les siestes, respectant le rythme de sommeil de chaque enfant.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Jardin Extérieur</h3>
+                    <p>Espace extérieur sécurisé avec jeux adaptés pour profiter du grand air et de la nature.</p>
+                </div>
+            </div>
+            
+            <div class="schedule-section">
+                <h3>Horaires d'Ouverture</h3>
+                <div class="schedule-grid">
+                    <div class="schedule-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Lundi - Vendredi</strong>
+                            <p>7h30 - 18h30</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item">
+                        <i class="fas fa-calendar-times"></i>
+                        <div>
+                            <strong>Week-ends et Jours Fériés</strong>
+                            <p>Fermé</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Équipe -->
+    <section id="equipe" class="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Notre Équipe</span>
+                <h2 class="section-title">Des Professionnels Qualifiés</h2>
+                <p class="section-description">
+                    Une équipe dévouée pour prendre soin de vos enfants
+                </p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Sophie Martin</h3>
+                        <p class="member-role">Directrice - Éducatrice de Jeunes Enfants</p>
+                        <p class="member-description">
+                            Diplômée d'État avec 15 ans d'expérience dans la petite enfance.
+                        </p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Julie Dupont</h3>
+                        <p class="member-role">Auxiliaire de Puériculture</p>
+                        <p class="member-description">
+                            Spécialisée dans l'accueil des tout-petits et l'accompagnement des familles.
+                        </p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Marie Lefevre</h3>
+                        <p class="member-role">Auxiliaire Petite Enfance</p>
+                        <p class="member-description">
+                            Passionnée par les activités d'éveil et le développement de l'enfant.
+                        </p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Dr. Pierre Rousseau</h3>
+                        <p class="member-role">Médecin Référent</p>
+                        <p class="member-description">
+                            Pédiatre assurant le suivi médical et les protocoles de santé.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Galerie -->
+    <section id="galerie" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nos Locaux</span>
+                <h2 class="section-title">Galerie Photos</h2>
+                <p class="section-description">
+                    Découvrez nos espaces accueillants et sécurisés
+                </p>
+            </div>
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="espaces">Espaces</button>
+                <button class="filter-btn" data-filter="activites">Activités</button>
+                <button class="filter-btn" data-filter="exterieur">Extérieur</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="espaces">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-home"></i>
+                        <p>Salle de jeux</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activites">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-paint-brush"></i>
+                        <p>Activités créatives</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterieur">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-tree"></i>
+                        <p>Jardin extérieur</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="espaces">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-bed"></i>
+                        <p>Espace repos</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activites">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-book-open"></i>
+                        <p>Coin lecture</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="espaces">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-utensils"></i>
+                        <p>Espace repas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contactez-Nous</span>
+                <h2 class="section-title">Prenez Contact</h2>
+                <p class="section-description">
+                    Nous serions ravis de répondre à toutes vos questions
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informations de Contact</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Adresse</strong>
+                            <p>15 Rue des Enfants<br>75000 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Téléphone</strong>
+                            <p>01 23 45 67 89</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <p>contact@petitsbambins.fr</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Horaires</strong>
+                            <p>Lundi - Vendredi<br>7h30 - 18h30</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <h3>Envoyez-nous un Message</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Prénom *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Nom *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Choisissez un sujet</option>
+                                <option value="inscription">Demande d'inscription</option>
+                                <option value="visite">Demande de visite</option>
+                                <option value="information">Demande d'information</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Envoyer le Message
+                        </button>
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-baby"></i>
+                        <span>Les Petits Bambins</span>
+                    </div>
+                    <p>Un environnement chaleureux et sécurisé pour l'épanouissement de votre enfant.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#a-propos">À Propos</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#equipe">Équipe</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#galerie">Galerie</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Mentions Légales</a></li>
+                        <li><a href="#">Politique de Confidentialité</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> 01 23 45 67 89</p>
+                    <p><i class="fas fa-envelope"></i> contact@petitsbambins.fr</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 15 Rue des Enfants, Paris</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Crèche Les Petits Bambins. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton Retour en Haut -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
